@@ -574,6 +574,40 @@ textarea:focus-visible,
     transition: margin-left 0.3s;
 }
 .project-btn:hover i { margin-left: 2rem; }
+/* The four main systems sit in a balanced 2 x 2 grid */
+.systems-cards { grid-template-columns: repeat(auto-fill, minmax(42rem, 1fr)); }
+@media (max-width: 520px) {
+    .systems-cards { grid-template-columns: 1fr; }
+}
+/* Group titles: "Full-stack systems" and "Front-end projects" */
+.projects-group {
+    width: 100%;
+    max-width: 120rem;
+    margin: 0 auto 3rem;
+    font-family: "Rowdies", sans-serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.15rem;
+    color: #fff;
+}
+.projects-cards + .projects-group { margin-top: 8rem; }
+/* "In progress" / "Planned" label on unfinished projects */
+.project-img { position: relative; }
+.project-status {
+    position: absolute;
+    top: 1.2rem;
+    left: 1.2rem;
+    padding: 0.4rem 1.4rem;
+    border-radius: 3rem;
+    background-color: #1d222a;
+    border: 0.2rem solid #29a587;
+    font-family: "Rowdies", sans-serif;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08rem;
+    color: #fff;
+}
 /* "View More" sits centred under the cards */
 .projects-cards > .btn {
     grid-column: 1 / -1;

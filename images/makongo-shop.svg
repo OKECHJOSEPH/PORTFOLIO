@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#14213d"/>
+  <g transform="translate(400 185)" fill="none" stroke="#e0b13d" stroke-width="6" stroke-linejoin="round">
+    <polygon points="0,-110 95,55 -95,55"/>
+    <circle cx="0" cy="0" r="38"/>
+    <circle cx="0" cy="0" r="10" fill="#e0b13d"/>
+    <path d="M-150 75 H150" stroke-width="4" opacity="0.6"/>
+  </g>
+  <g transform="translate(560 120)" fill="#e0b13d" opacity="0.9">
+    <path d="M0 30 h70 l-8 60 h-54z"/><path d="M15 30 a20 20 0 0 1 40 0" fill="none" stroke="#e0b13d" stroke-width="5"/>
+  </g>
+  <text x="400" y="355" text-anchor="middle" font-family="Georgia, serif" font-size="50" font-weight="700" letter-spacing="10" fill="#f4efe1">MAKONGO</text>
+  <text x="400" y="405" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#e0b13d">Online shop · M-Pesa checkout · Admin</text>
+</svg>

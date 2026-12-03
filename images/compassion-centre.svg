@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8582c"/><stop offset="1" stop-color="#e89a3c"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <circle cx="700" cy="420" r="160" fill="#fff" opacity="0.08"/>
+  <circle cx="80" cy="60" r="120" fill="#fff" opacity="0.08"/>
+  <!-- heart held by two hands -->
+  <g transform="translate(400 190)">
+    <path d="M0 40 C-80 -20 -70 -100 -20 -100 C5 -100 0 -80 0 -70 C0 -80 -5 -100 20 -100 C70 -100 80 -20 0 40Z" fill="#fff"/>
+    <path d="M-170 40 q60 -10 110 40 q20 20 60 20 h0 q40 0 60 -20 q50 -50 110 -40 v40 q-60 -5 -100 40 q-30 30 -70 30 q-40 0 -70 -30 q-40 -45 -100 -40z" fill="#1d222a"/>
+  </g>
+  <text x="400" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#fff">Makongo Compassion Centre</text>
+  <text x="400" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#fff4e6">Community Website &amp; Admin System</text>
+</svg>
