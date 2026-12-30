@@ -2,443 +2,311 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joseph Namukowa Okech | IT Support Engineer and Developer</title>
-    <meta name="description" content="Joseph Namukowa Okech: IT support engineer, web developer and ICT trainer in Nairobi, Kenya. CCNA certified, BSc Information Technology.">
-    <meta property="og:title" content="Joseph Namukowa Okech | IT Support Engineer and Developer">
-    <meta property="og:description" content="IT support, networking, Linux and web development. Based in Nairobi, Kenya.">
-    <meta property="og:image" content="images/dev.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Joseph Okech | Software Developer in Nairobi</title>
+    <meta name="description" content="Joseph Namukowa Okech is a software developer in Nairobi, Kenya. Web systems in TypeScript, React, Next.js and PostgreSQL with live demos to try, and the cloud and servers to run them.">
+    <meta property="og:title" content="Joseph Okech | Software Developer in Nairobi">
+    <meta property="og:description" content="Systems built for Kenyan problems, with live demos, and the cloud, servers and networks behind them.">
+    <meta property="og:image" content="https://josephokech.vercel.app/images/dev.jpg">
+    <meta name="theme-color" content="#171c23">
+    <link rel="icon" href="images/tab-photo.png">
+    <link rel="preload" href="fonts/rowdies-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;700&family=Kenia&family=Mukta:wght@200;300;400;500;600;700;800&family=Rowdies:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-
-    <!--Container-->
-    <div class="container">
-        <!--Navigation-->
-        <div class="menu-icon" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-            <div class="line line-1"></div>
-            <div class="line line-2"></div>
-        </div>
-        <nav class="navigation" id="site-nav" aria-label="Main">
-            <div class="section-border"></div>
-            <div class="nav-items">
-                <a href="#home">Home</a>
-                <a href="#skills">Skills</a>
+    <a class="skip" href="#main">Skip to the page</a>
+    <header class="top" id="top">
+        <div class="wrap top-row">
+            <a class="logo" href="#home">Joseph <span>Okech</span></a>
+            <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+            <nav id="site-nav" aria-label="Main">
                 <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
                 <a href="#contact">Contact</a>
-            </div>
-        </nav>
-        <!--End of Navigation-->
-
-        <!--Landing-->
-        <section class="landing" id="home">
-            <h1 class="section-bg-heading" aria-hidden="true">Developer</h1>
-            <div class="logo">
-                <span>Joseph</span>
-                <span>Okech</span>
-            </div>
-            <div class="banner">
-                <div class="section-border"></div>
-                <div class="developer-info">
-                    <h3 class="greeting">Hello, <span>my name is</span></h3>
-                    <h1 class="name"><span>Joseph</span> Okech</h1>
-                    <h3 class="prof">I am an <span>IT Support Engineer</span></h3>
-                    <p class="about">I keep systems running and build the software
-                        that runs on them: networks, Linux servers,
-                        databases and the web. CCNA certified, BSc in IT.</p>
-                    <div class="social-media">
-                        <a href="https://github.com/projectjosephokech" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/project-joseph-238019407/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="mailto:jnamkoa@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
-                    </div>
-                    <div class="cv">
-                        <!-- EDIT: save your CV as Joseph-Okech-CV.pdf in the same folder as this page -->
-                        <button type="button" class="btn cv-btn" onclick="window.location.href='Joseph-Okech-CV.pdf'">Download CV</button>
-                        <a href="#skills"><span>My Skills</span></a>
+                <a href="Joseph-Okech-CV.pdf">Download CV</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero" id="home">
+            <div class="wrap hero-grid">
+                <div class="hero-text">
+                    <p class="hello">Hello, my name is</p>
+                    <h1>Joseph Okech</h1>
+                    <p class="role">Software developer in Nairobi</p>
+                    <p class="about">I build web systems for Kenyan businesses and colleges with TypeScript, React, Next.js and PostgreSQL. I also run Google Cloud for a community organisation, so I know what a system needs after it goes live. I came into computing from running a business, so I start with the problem.</p>
+                    <div class="actions">
+                        <a class="btn" href="#projects">See my projects</a>
+                        <a class="btn quiet" href="#contact">Send me a message</a>
                     </div>
                 </div>
-                <div class="developer-img">
-                    <div class="dev-img-wrapper">
-                        <img src="images/dev.jpg" alt="Joseph Okech in a grey suit and blue tie">
-                    </div>
-                    <div class="dev-experience dev-work">
-                        <span>5+</span>
-                        <span>Years in IT</span>
-                    </div>
-                    <div class="dev-projects dev-work">
-                        <span>CCNA</span>
-                        <span>Certified</span>
-                    </div>
+                <div class="hero-pics">
+                    <img class="me" src="images/dev.jpg" alt="Joseph Okech in a grey suit and blue tie" width="960" height="958">
+                    <img class="peek one" src="images/route-fuel-optimiser.webp" alt="" width="1200" height="749">
+                    <img class="peek two" src="images/tvet-exam-erp.webp" alt="" width="1200" height="749">
                 </div>
             </div>
         </section>
-        <!--End of Landing-->
 
-        <!--skills-->
-        <section class="skills" id="skills">
-            <h1 class="section-bg-heading" aria-hidden="true">My Skills</h1>
-            <h2 class="section-heading">Professional Skills</h2>
-            <h3 class="sub-heading">My <span>Skills</span></h3>
-            <div class="section-border"></div>
-            <div class="skills-cards">
-                <div class="skills-card">
-                    <div class="skill">
-                        <span>Training</span>
-                        <span>KASNEB</span>
-                    </div>
-                    <p>I teach networking, Linux, databases and programming, and explain complex systems simply.</p>
-                    <div class="skills-card-progress">
-                    </div>
+        <section class="block" id="projects">
+            <div class="wrap">
+                <h2 class="reveal">Systems built for Kenyan problems</h2>
+                <p class="intro reveal">I set the requirements and test each system. AI tools write much of the code. Every system uses made-up people and data, and M-Pesa, SMS and KRA eTIMS are simulated. The code is private, and I can show it on request. Press a picture to enlarge it.</p>
+            <article class="lead reveal">
+                <button type="button" class="shot" data-full="images/tvet-exam-erp.webp" data-title="College fees and exams" aria-label="Enlarge the picture of College fees and exams"><img src="images/tvet-exam-erp.webp" alt="The bursar&#x27;s page of the college system: fees collected, fees owed and today&#x27;s class tests" width="1200" height="749" loading=lazy decoding="async"></button>
+                <div class="lead-text">
+                    <h3>College fees and exams</h3>
+                    <p>Term invoices, with M-Pesa and bank payments matched to the right student. Exam entries, and class tests sat on lab computers with sealed papers and blind marking.</p>
+                    <p class="tech">Next.js, TypeScript, PostgreSQL. 39 automated tests.</p>
+                    <a class="btn" href="https://college-fees-exams.vercel.app">Open the live demo</a>
                 </div>
-                <div class="skills-card">
-                    <div class="skill">
-                        <span>Networking</span>
-                        <span>CCNA</span>
-                    </div>
-                    <p>Setting up, configuring and troubleshooting networks, from IP addressing to routing.</p>
-                    <div class="skills-card-progress">
-                    </div>
+            </article>
+            <article class="lead reveal">
+                <button type="button" class="shot" data-full="images/offline-pos-etims.webp" data-title="Shop till that works offline" aria-label="Enlarge the picture of Shop till that works offline"><img src="images/offline-pos-etims.webp" alt="The back office of the shop till: takings at three branches and what needs attention" width="1200" height="749" loading=lazy decoding="async"></button>
+                <div class="lead-text">
+                    <h3>Shop till that works offline</h3>
+                    <p>It keeps selling with no network, then sends the sales in order when the signal returns. VAT, refunds, cash-ups and stock, with tax invoices signed by a practice version of KRA eTIMS.</p>
+                    <p class="tech">Next.js, TypeScript, PostgreSQL. 19 automated tests.</p>
+                    <a class="btn" href="https://offline-shop-till.vercel.app">Open the live demo</a>
                 </div>
-                <div class="skills-card">
-                    <div class="skill">
-                        <span>Support</span>
-                        <span>Incidents</span>
-                    </div>
-                    <p>Diagnosing hardware, software and connectivity faults, fixing the cause and documenting it.</p>
-                    <div class="skills-card-progress">
-                    </div>
+            </article>
+            <article class="lead reveal">
+                <button type="button" class="shot" data-full="images/route-fuel-optimiser.webp" data-title="Delivery routes and fuel" aria-label="Enlarge the picture of Delivery routes and fuel"><img src="images/route-fuel-optimiser.webp" alt="The dispatch page of the route planner: four trucks and their drops drawn on a map" width="1200" height="749" loading=lazy decoding="async"></button>
+                <div class="lead-text">
+                    <h3>Delivery routes and fuel</h3>
+                    <p>Plans each truck&#x27;s day around weight, shop hours and rush hour. Drivers get a page that works without signal, and fuel-card statements are checked against the distance driven.</p>
+                    <p class="tech">Next.js, TypeScript, PostgreSQL. 20 automated tests.</p>
+                    <a class="btn" href="https://delivery-route-planner-rust.vercel.app">Open the live demo</a>
                 </div>
-                <div class="skills-card">
-                    <div class="skill">
-                        <span>Web Dev</span>
-                        <span>JavaScript</span>
+            </article>
+                <h3 class="group reveal">More systems</h3>
+                <div class="cards">
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/ict-student-portal.webp" data-title="ICT student portal" aria-label="Enlarge the picture of ICT student portal"><img src="images/ict-student-portal.webp" alt="The class feed of the student portal, with announcements, groups and messages, all made-up people" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>ICT student portal</h4>
+                        <p>Students sign in with an email code, an administrator approves new ones, and everyone shares a class feed. Prototype, demo on request.</p>
+                        <p class="tech">JavaScript, Supabase</p>
+                        
                     </div>
-                    <p>Responsive websites and web apps with HTML, CSS, JavaScript, React and Next.js.</p>
-                    <div class="skills-card-progress">
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/camino.webp" data-title="Camino for shops and schools" aria-label="Enlarge the picture of Camino for shops and schools"><img src="images/camino.webp" alt="A learner&#x27;s fee statement in Camino, with an M-Pesa payment and a reversed receipt" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Camino for shops and schools</h4>
+                        <p>A till that works offline, admissions, term billing, receipts, attendance, marks and report cards on one platform. 231 tests.</p>
+                        <p class="tech">React, Fastify, PostgreSQL</p>
+                        
                     </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/makongo-shop.webp" data-title="Makongo online shop" aria-label="Enlarge the picture of Makongo online shop"><img src="images/makongo-shop.webp" alt="The home page of the Makongo online shop" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Makongo online shop</h4>
+                        <p>M-Pesa checkout, delivery zones, coupons, reviews and refunds. 53 tests.</p>
+                        <p class="tech">Next.js, PostgreSQL</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/agri-credit-scoring.webp" data-title="Farm input loans" aria-label="Enlarge the picture of Farm input loans"><img src="images/agri-credit-scoring.webp" alt="The loans overview: owed, offers and weather risk by ward" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Farm input loans</h4>
+                        <p>Scores maize farmers for loans from farm walks, satellite greenness and 30 years of rain. Only a person can decline one. 29 tests.</p>
+                        <p class="tech">Next.js, maps, SMS</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/swahili-voice-crm.webp" data-title="Kiswahili and Sheng help desk" aria-label="Enlarge the picture of Kiswahili and Sheng help desk"><img src="images/swahili-voice-crm.webp" alt="The help desk queues, with how many customers wait in each" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Kiswahili and Sheng help desk</h4>
+                        <p>Reads messages in Kiswahili, Sheng and English, finds M-Pesa codes and amounts in words, and sends each to the right queue. 21 tests.</p>
+                        <p class="tech">Next.js, language rules</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/pan-african-eor-payroll.webp" data-title="Payroll for three countries" aria-label="Enlarge the picture of Payroll for three countries"><img src="images/pan-african-eor-payroll.webp" alt="The December payroll for Kenya, Uganda and Tanzania" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Payroll for three countries</h4>
+                        <p>Runs pay in Kenya, Uganda and Tanzania under dated tax rules. A second person approves every run. 19 tests.</p>
+                        <p class="tech">Next.js, ledger</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/payg-solar-iot-billing.webp" data-title="Pay-as-you-go solar" aria-label="Enlarge the picture of Pay-as-you-go solar"><img src="images/payg-solar-iot-billing.webp" alt="The billing page: which customers lose light in the coming days" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Pay-as-you-go solar</h4>
+                        <p>Turns small M-Pesa payments into days of light by keypad token, and stops charging for cold rooms that ran warm. 29 tests.</p>
+                        <p class="tech">Next.js, devices</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/ev-fleet-battery-swap.webp" data-title="Boda battery swapping" aria-label="Enlarge the picture of Boda battery swapping"><img src="images/ev-fleet-battery-swap.webp" alt="The network page: stations, batteries and swaps that need a decision" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Boda battery swapping</h4>
+                        <p>Bills riders for the energy they used, sets hot batteries aside and warns stations before they run short. 31 tests.</p>
+                        <p class="tech">Next.js, live readings</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/coastal-cold-chain-logistics.webp" data-title="Cold rooms for coastal farmers" aria-label="Enlarge the picture of Cold rooms for coastal farmers"><img src="images/coastal-cold-chain-logistics.webp" alt="The cold rooms page, with a chart of which rooms are at risk" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Cold rooms for coastal farmers</h4>
+                        <p>Works out each lot&#x27;s shelf life from the temperature it really sat in, and sends out the oldest first. 23 tests.</p>
+                        <p class="tech">Next.js, sensors</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/embedded-micro-insurance.webp" data-title="Weather insurance by SMS" aria-label="Enlarge the picture of Weather insurance by SMS"><img src="images/embedded-micro-insurance.webp" alt="The season page: rain measured against each area&#x27;s trigger" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Weather insurance by SMS</h4>
+                        <p>Rain-based cover for farmers, bought by SMS in Kiswahili or English. Two people approve each payout. 25 tests.</p>
+                        <p class="tech">Next.js, SMS</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/stablecoin-mpesa-rails.webp" data-title="Transfers to mobile wallets" aria-label="Enlarge the picture of Transfers to mobile wallets"><img src="images/stablecoin-mpesa-rails.webp" alt="The settlement board: money that arrived and where it was sent" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Transfers to mobile wallets</h4>
+                        <p>Pays money sent from abroad to mobile wallets only after it is final and screened. The books must balance. 30 tests.</p>
+                        <p class="tech">Next.js, ledger</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/carbon-dioxide-mrv-engine.webp" data-title="Carbon removal records" aria-label="Enlarge the picture of Carbon removal records"><img src="images/carbon-dioxide-mrv-engine.webp" alt="A chart of the carbon stored in 2026, less each deduction" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Carbon removal records</h4>
+                        <p>Measures carbon removal, has it checked by an independent verifier and makes sure no tonne is counted twice. 32 tests.</p>
+                        <p class="tech">Next.js, audit log</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/jude-tv-king.webp" data-title="Jude T.V. King" aria-label="Enlarge the picture of Jude T.V. King"><img src="images/jude-tv-king.webp" alt="The home page of the Jude T.V. King coaching site" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Jude T.V. King</h4>
+                        <p>A coaching platform with courses and certificates, session booking, a shop, donations and a blog.</p>
+                        <p class="tech">React, Express, PostgreSQL</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/kenya-worldview.webp" data-title="Kenya WorldView" aria-label="Enlarge the picture of Kenya WorldView"><img src="images/kenya-worldview.webp" alt="A two kilometre study circle over Umoja 1, Nairobi, in Kenya WorldView" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Kenya WorldView</h4>
+                        <p>A globe and map of Kenya for studying an area with satellite pictures, weather and public data, each with its source and date.</p>
+                        <p class="tech">Cesium, MapLibre</p>
+                        
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <button type="button" class="shot" data-full="images/libraries.webp" data-title="Six Kenyan developer libraries" aria-label="Enlarge the picture of Six Kenyan developer libraries"><img src="images/libraries.webp" alt="Test results of the six libraries, all passed" width="1200" height="749" loading=lazy decoding="async"></button>
+                    <div class="card-text">
+                        <h4>Six Kenyan developer libraries</h4>
+                        <p>M-Pesa requests, SMS, Kenyan phone and KRA PIN checks, money and VAT, CBC grading and working offline. 267 tests.</p>
+                        <p class="tech">TypeScript</p>
+                        
+                    </div>
+                </article>
                 </div>
-                <div class="skills-card">
-                    <div class="skill">
-                        <span>Linux</span>
-                        <span>Ubuntu</span>
-                    </div>
-                    <p>Users and permissions, packages, services, SSH, and finding faults in the system logs.</p>
-                    <div class="skills-card-progress">
-                    </div>
-                </div>
-                <div class="skills-card">
-                    <div class="skill">
-                        <span>Databases</span>
-                        <span>SQL</span>
-                    </div>
-                    <p>Designing relational databases and writing SQL queries to find, report on and fix data.</p>
-                    <div class="skills-card-progress">
-                    </div>
-                </div>
-
+                <button type="button" class="btn quiet more" id="more" hidden>Show 9 more systems</button>
+                <h3 class="group reveal">Earlier work</h3>
+                <ul class="early">
+                <li class="reveal"><img src="images/nextjs-portfolio.jpg" alt="Home page of the Next.js developer portfolio" width="800" height="475" loading="lazy"><div><h4>Tested developer portfolio</h4><p>A site with 60 automated tests on every change.</p></div></li>
+                <li class="reveal"><img src="images/project2.png" alt="Calculator with a number pad and arithmetic buttons" width="394" height="611" loading="lazy"><div><h4>Calculator</h4><p>A working calculator, built on campus.</p></div></li>
+                <li class="reveal"><img src="images/project1.png" alt="Contact form with recipient email and name fields" width="874" height="1006" loading="lazy"><div><h4>Contact form</h4><p>A clean form, built on campus.</p></div></li>
+                </ul>
             </div>
-
         </section>
-        <!--End of skills-->
 
-        <!--Projects-->
-        <section class="projects" id="projects">
-            <h1 class="section-bg-heading" aria-hidden="true">My Projects</h1>
-            <h2 class="section-heading">Portfolio</h2>
-            <h3 class="sub-heading">My <span>Projects</span></h3>
-            <h3 class="projects-group">Full-stack systems</h3>
-            <div class="projects-cards systems-cards">
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/makongo-shop.svg" alt="Cover graphic for the Makongo online shop: a gold geometric emblem on navy">
-                        <span class="project-status">Built</span>
-                    </div>
-                    <div class="techs">
-                        <span>Next.js</span>
-                        <span>PostgreSQL</span>
-                        <span>M-Pesa</span>
-                    </div>
-                    <h3 class="project-name poject-name">Makongo Online Shop</h3>
-                    <p class="project-desc">Kenyan e-commerce: M-Pesa STK checkout, delivery zones, coupons, reviews, wishlist, refunds, SMS and email updates, admin. 53 automated tests.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">View Code <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/camino-drive.svg" alt="Cover graphic for Camino Drive System: a receipt and a school record card">
-                        <span class="project-status">In development</span>
-                    </div>
-                    <div class="techs">
-                        <span>TypeScript</span>
-                        <span>PostgreSQL</span>
-                        <span>Multi-tenant</span>
-                    </div>
-                    <h3 class="project-name poject-name">Camino Drive System</h3>
-                    <p class="project-desc">One platform for shops and schools: till, admissions with guardian consent, term billing, receipts and a fee ledger that never deletes. 178 tests.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">Follow Progress <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/shivana-academy.svg" alt="Cover graphic for Shivana Academy: an arched doorway with a rising sun">
-                        <span class="project-status">Built</span>
-                    </div>
-                    <div class="techs">
-                        <span>Next.js</span>
-                        <span>Turso</span>
-                        <span>Stripe</span>
-                    </div>
-                    <h3 class="project-name poject-name">Shivana Academy</h3>
-                    <p class="project-desc">Online academy with its own brand: course catalogue, enrolment and payment, lessons with video and quizzes, progress tracking and admin. 18 tests.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">View Code <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/nextjs-portfolio.jpg" alt="Home page of the Next.js developer portfolio">
-                        <span class="project-status">Built</span>
-                    </div>
-                    <div class="techs">
-                        <span>Next.js</span>
-                        <span>Playwright</span>
-                        <span>CI</span>
-                    </div>
-                    <h3 class="project-name poject-name">Tested Developer Portfolio</h3>
-                    <p class="project-desc">A Next.js site whose content is checked at build time, with 60 unit, end-to-end and accessibility tests on every push.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech/developer-portfolio', '_blank')">View Code <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/makongo-college.svg" alt="Cover graphic for the Makongo College system: a graduation cap">
-                        <span class="project-status">Planned</span>
-                    </div>
-                    <div class="techs">
-                        <span>Next.js</span>
-                        <span>PostgreSQL</span>
-                        <span>Roles</span>
-                    </div>
-                    <h3 class="project-name poject-name">Makongo College System</h3>
-                    <p class="project-desc">Students, courses, learning materials, assignments and records, with separate logins for admins, lecturers and students.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">Follow Progress <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/compassion-centre.svg" alt="Cover graphic for Makongo Compassion Centre: a heart held in two hands">
-                        <span class="project-status">Planned</span>
-                    </div>
-                    <div class="techs">
-                        <span>Next.js</span>
-                        <span>PostgreSQL</span>
-                        <span>Roles</span>
-                    </div>
-                    <h3 class="project-name poject-name">Makongo Compassion Centre</h3>
-                    <p class="project-desc">Public website plus an admin system for events, volunteers, beneficiaries, donations and announcements.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">Follow Progress <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-            </div>
-            <h3 class="projects-group">Front-end projects</h3>
-            <div class="projects-cards">
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/project1.png" alt="Contact form with recipient email and name fields">
-                    </div>
-                    <div class="techs">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-                    <h3 class="project-name poject-name">Contact Form</h3>
-                    <p class="project-desc">A clean form layout with labelled fields and clear spacing.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">See Project <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/project2.png" alt="Calculator with a number pad and arithmetic buttons">
-                    </div>
-                    <div class="techs">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-                    <h3 class="project-name poject-name">Calculator</h3>
-                    <p class="project-desc">A working calculator with a number pad and arithmetic operators.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">See Project <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/project3.png" alt="Contact page with an illustration of people around a large phone">
-                    </div>
-                    <div class="techs">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-                    <h3 class="project-name poject-name">Contact Us</h3>
-                    <p class="project-desc">A contact page pairing an illustration with a simple layout.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">See Project <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/project4.png" alt="Website shown on a desktop, laptop, tablet and phone">
-                    </div>
-                    <div class="techs">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-                    <h3 class="project-name poject-name">Website</h3>
-                    <p class="project-desc">A landing page that adapts to desktop, tablet and phone screens.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">See Project <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/project5.png" alt="Restaurant menu page with food photos and prices">
-                    </div>
-                    <div class="techs">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-                    <h3 class="project-name poject-name">Menu</h3>
-                    <p class="project-desc">A restaurant menu presenting dishes, photos and prices clearly.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">See Project <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/project6.png" alt="Profile card with a photo, name and short bio">
-                    </div>
-                    <div class="techs">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-                    <h3 class="project-name poject-name">Profile Card</h3>
-                    <p class="project-desc">A compact card with a photo, name, role and contact actions.</p>
-                    <button type="button" class="project-btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">See Project <i class="fa-sharp fa-solid fa-arrow-right"></i></button>
-                </div>
-                <button type="button" class="btn" onclick="window.open('https://github.com/projectjosephokech', '_blank')">View More</button>
-            </div>
-            <div class="section-border"></div>
-        </section>
-        <!--End of projects-->
-
-        <!--Contact-->
-        <section class="contact" id="contact">
-            <h1 class="section-bg-heading" aria-hidden="true">Contact Me</h1>
-            <h2 class="section-heading">Contact</h2>
-            <h3 class="sub-heading">Let’s <span>Have Some Talk</span></h3>
-            <div class="section-border"></div>
-            <div class="contact-content">
-                <div class="contact-left">
-                    <div class="address">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <div class="contact-info">
-                            <span>Address</span>
-                            <span>Nairobi, Kenya</span>
-                        </div>
-                    </div>
-                    <div class="freelance">
-                        <i class="fa-regular fa-user"></i>
-                        <div class="contact-info">
-                            <span>Availability</span>
-                            <span>Open to IT support and developer roles</span>
-                        </div>
-                    </div>
-                    <div class="email">
-                        <i class="fa-regular fa-envelope"></i>
-                        <div class="contact-info">
-                            <span>Email</span>
-                            <span>jnamkoa@gmail.com</span>
-                        </div>
-                    </div>
-                    <div class="phone">
-                        <i class="fa-solid fa-phone"></i>
-                        <div class="contact-info">
-                            <span>Phone</span>
-                            <span>+254 707 907 754</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-right">
-                    <!-- Messages are delivered to your email through Formspree (free plan). -->
-                    <form action="https://formspree.io/f/mgakkqpy" method="POST">
-                        <input type="hidden" name="_subject" value="New message from your portfolio">
-                        <div class="input-groups">
-                            <div class="input-group">
-                                <label for="name">Your Full Name <i class="fa-solid fa-asterisk"></i></label>
-                                <input type="text" id="name" name="name" autocomplete="name" minlength="2" required>
-                            </div>
-                            <div class="input-group">
-                                <label for="email">Your Email Address <i class="fa-solid fa-asterisk"></i></label>
-                                <input type="email" id="email" name="email" autocomplete="email" required>
-                            </div>
-                        </div>
-                        <div class="input-group">
-                            <label for="subject">Your Subject<i class="fa-solid fa-asterisk"></i></label>
-                            <input type="text" id="subject" name="subject" required>
-                        </div>
-                        <div class="input-group">
-                            <label for="message">Your Message <i class="fa-solid fa-asterisk"></i></label>
-                            <textarea name="message" id="message" cols="30" rows="10" minlength="10" required></textarea>
-                        </div>
-                        <button type="submit" class="contact-btn">Send Message</button>
-                    </form>
+        <section class="block tint" id="skills">
+            <div class="wrap">
+                <h2 class="reveal">What I work with</h2>
+                <dl class="skills">
+                    <div class="reveal"><dt>Languages</dt><dd>TypeScript, JavaScript, SQL, Python, PHP, Java, C, C++, Visual Basic, HTML, CSS, Bash, PowerShell</dd></div>
+                    <div class="reveal"><dt>Web and apps</dt><dd>React, Next.js, Node.js, Express, Fastify, Tailwind CSS, REST APIs, web apps that work offline, Electron, MapLibre and Cesium maps</dd></div>
+                    <div class="reveal"><dt>Data and testing</dt><dd>PostgreSQL, database design, Supabase, Drizzle ORM, Vitest, Jest, reports to Excel and PDF</dd></div>
+                    <div class="reveal"><dt>Payments and messages</dt><dd>M-Pesa Daraja, SMS and KRA eTIMS in practice mode, Stripe</dd></div>
+                    <div class="reveal"><dt>Working with AI</dt><dd>AI-assisted development, prompt writing, and testing and reviewing AI-written code</dd></div>
+                    <div class="reveal"><dt>Cloud and tools</dt><dd>Google Cloud (Kubernetes Engine, Cloud Run, Compute Engine, Cloud SQL, IAM, billing), Docker, Git, GitHub Actions, Vercel, Google Apps Script</dd></div>
+                    <div class="reveal"><dt>Servers</dt><dd>Ubuntu, Windows Server, Nginx, Apache, SSH, backups</dd></div>
+                    <div class="reveal"><dt>Networks</dt><dd>TCP/IP, subnetting, routing, switching, VLANs, DNS, DHCP, firewalls, Wi-Fi</dd></div>
+                </dl>
+                <div class="learning reveal">
+                    <h3>Currently learning</h3>
+                    <ul>
+                        <li>AI engineering: apps built on language models, search over documents, agents and how to test them</li>
+                        <li>Browser testing with Playwright</li>
+                        <li>Terraform</li>
+                    </ul>
                 </div>
             </div>
         </section>
-        <!--End of contact-->
 
-        <!--Footer-->
-        <footer class="footer">
-            <div class="icons">
-                <a href="https://github.com/projectjosephokech" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/project-joseph-238019407/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="mailto:jnamkoa@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        <section class="block" id="experience">
+            <div class="wrap narrow">
+                <h2 class="reveal">Experience</h2>
+                <ol class="jobs">
+                    <li class="reveal"><p class="when">2025 to present</p><h3>IT and Google Cloud Administrator, volunteer</h3><p class="where">Makongo Compassion Centre</p><p>I run the organisation&#x27;s Google Cloud for 10 users across 12 services: accounts and access, billing and budgets, Kubernetes Engine, Cloud Run, Compute Engine, Cloud Storage and Cloud SQL.</p></li>
+                    <li class="reveal"><p class="when">September to October 2024</p><h3>ICT Attachment</h3><p class="where">Ruben Centre</p><p>I maintained the local network, adjusted routers and Wi-Fi for better coverage, fixed computer, printer and software faults, started an equipment inventory and ran a staff campaign on passwords and phishing.</p></li>
+                    <li class="reveal"><p class="when">January 2021 to July 2022</p><h3>IT Technician</h3><p class="where">Ruben Centre</p><p>I administered the computer network, kept staff and learner systems available, fixed hardware, software and network faults and recorded the fixes.</p></li>
+                </ol>
+                <h3 class="also reveal">Teaching</h3>
+                <ul class="study">
+                    <li class="reveal"><strong>ICT Trainer, KIPS Technical College</strong>July 2025 to present. I guide full-stack web projects from database to deployment, and run server and network labs.</li>
+                    <li class="reveal"><strong>ICT Instructor, Makongo Computer College</strong>August 2022 to present. Networks, databases, programming and systems analysis.</li>
+                </ul>
+                <h3 class="also reveal">Education</h3>
+                <ul class="study">
+                    <li class="reveal"><strong>MSc Information Technology, in progress</strong>Jomo Kenyatta University of Agriculture and Technology</li>
+                    <li class="reveal"><strong>BSc Information Technology</strong>Zetech University, Second Class Honours, Upper Division</li>
+                    <li class="reveal"><strong>CCNA and Cyber Security courses</strong>Zetech University</li>
+                </ul>
             </div>
-            <div class="copyright">
-                <p>&copy; 2026 Joseph <span>Okech</span>All Rights Reserved.</p>
-            </div>
-            <div class="author">
-                <p>Design by <span>Camino Drive</span></p>
-            </div>
-        </footer>
-        <!--End of footer-->
-    </div>
-    <!--End of Container-->
+        </section>
 
+        <section class="block tint" id="contact">
+            <div class="wrap contact">
+                <div class="reveal">
+                    <h2>Send me a message</h2>
+                    <p class="intro">Write it here and it reaches my inbox. I am open to developer roles first, and to cloud and systems administration.</p>
+                    <dl class="details">
+                        <div><dt>Email</dt><dd><span id="mail">project.josephokech@gmail.com</span> <button type="button" class="copy" data-copy="project.josephokech@gmail.com">Copy</button></dd></div>
+                        <div><dt>Phone</dt><dd><a href="tel:+254707907754">+254 707 907 754</a></dd></div>
+                        <div><dt>Place</dt><dd>Nairobi, Kenya</dd></div>
+                        <div><dt>Elsewhere</dt><dd><a href="https://www.linkedin.com/in/project-joseph-238019407/">LinkedIn</a>, <a href="https://github.com/OKECHJOSEPH">GitHub</a></dd></div>
+                    </dl>
+                </div>
+                <form class="reveal" id="message-form" action="https://formspree.io/f/mgakkqpy" method="POST">
+                    <input type="hidden" name="_subject" value="New message from your portfolio">
+                    <p class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+                    <div class="pair">
+                        <div><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" minlength="2" maxlength="100" required></div>
+                        <div><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+                    </div>
+                    <div><label for="subject">Subject</label><input id="subject" name="subject" type="text" maxlength="150" required></div>
+                    <div><label for="message">Message</label><textarea id="message" name="message" rows="7" minlength="10" maxlength="5000" required></textarea></div>
+                    <button type="submit" class="btn">Send message</button>
+                    <p class="result" id="form-result" role="status" tabindex="-1"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="wrap foot"><p>© 2026 Joseph Okech</p><a href="#home">Back to the top</a></footer>
+    <dialog id="viewer" aria-labelledby="viewer-title">
+        <div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="btn quiet" id="viewer-close">Close</button></div>
+        <div class="viewer-pic"><img alt=""></div>
+    </dialog>
     <script src="script.js"></script>
-    <script>
-        // Menu helpers: open with Enter or Space, close after choosing a link or pressing Escape.
-        // Wrapped in a function so these names don't clash with the ones in script.js.
-        (function () {
-            var icon = document.querySelector(".menu-icon");
-            var box = document.querySelector(".container");
-
-            function updateLabel() {
-                var open = box.classList.contains("change");
-                icon.setAttribute("aria-expanded", open);
-                icon.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-            }
-
-            icon.addEventListener("click", function () { setTimeout(updateLabel, 0); });
-            icon.addEventListener("keydown", function (e) {
-                if (e.key === "Enter" || e.key === " ") { e.preventDefault(); icon.click(); }
-            });
-            document.querySelectorAll(".nav-items a").forEach(function (link) {
-                link.addEventListener("click", function () {
-                    box.classList.remove("change");
-                    updateLabel();
-                });
-            });
-            document.addEventListener("keydown", function (e) {
-                if (e.key === "Escape" && box.classList.contains("change")) {
-                    box.classList.remove("change");
-                    updateLabel();
-                    icon.focus();
-                }
-            });
-        })();
-    </script>
 </body>
 </html>
